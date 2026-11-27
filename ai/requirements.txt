@@ -1,0 +1,15 @@
+fastapi==0.115.12
+uvicorn==0.34.2
+python-multipart==0.0.20
+pypdf==5.5.0
+python-docx==1.1.2
+scikit-learn==1.8.0
+sklearn-crfsuite==0.5.0
+joblib==1.5.3
+httpx==0.28.1
+pytest==8.3.5
+# Semantic matching (service/semantic.py). CPU-only torch keeps the install small;
+# without these packages the service still runs, minus the semantic component.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+sentence-transformers==6.3.0

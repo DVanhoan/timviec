@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    CareerUp palette. The app has its own dark-mode switch (Settings), so both palettes
+    live here and ui/theme/AppColors.kt picks one. Change a colour here, never in code.
+-->
+<resources>
+    <!-- Light -->
+    <color name="light_primary">#FF4F35E8</color>
+    <color name="light_primary_dark">#FF2A1A9C</color>
+    <color name="light_on_primary">#FFFFFFFF</color>
+    <color name="light_lavender">#FFDCD3FF</color>
+    <color name="light_lavender_light">#FFEBE6FF</color>
+    <color name="light_on_lavender">#FF2A1A9C</color>
+    <color name="light_brand_text">#FF3D25D6</color>
+    <color name="light_orange">#FFFF8A3D</color>
+    <color name="light_orange_light">#FFFFEEE3</color>
+    <color name="light_ink">#FF14102E</color>
+    <color name="light_muted">#FF5A5675</color>
+    <color name="light_subtle">#FF8A86A3</color>
+    <color name="light_background">#FFF2F1F8</color>
+    <color name="light_surface">#FFFFFFFF</color>
+    <color name="light_surface_variant">#FFE9E7F3</color>
+    <color name="light_border">#FFE1DEEE</color>
+    <color name="light_cyan">#FFAFECFE</color>
+    <color name="light_peach">#FFFFD6AE</color>
+    <color name="light_lilac">#FFBEB0FF</color>
+    <color name="light_green">#FF00BE72</color>
+    <color name="light_red">#FFFF4B4B</color>
+    <color name="light_navy_gradient_start">#FF1A0E5E</color>
+    <color name="light_navy_gradient_end">#FF4F35E8</color>
+    <color name="light_slider_track">#FFDCD8EA</color>
+    <color name="light_tile_remote">#FFC9F1FF</color>
+    <color name="light_tile_full_time">#FFE2D6FF</color>
+    <color name="light_tile_part_time">#FFFFE6C4</color>
+    <color name="light_brand_start">#FF7357FF</color>
+    <color name="light_brand_end">#FF3D1FD1</color>
+    <color name="light_glow_violet">#2E8C78FF</color>
+    <color name="light_glow_orange">#24FFB27A</color>
+    <color name="light_glow_cyan">#1F6FD8FF</color>
+    <color name="light_tile_remote_end">#FF8FDDF7</color>
+    <color name="light_tile_full_time_end">#FFC1ACFF</color>
+    <color name="light_tile_part_time_end">#FFFFCB8A</color>
+
+    <!-- Dark: same brand accents, neutrals inverted for contrast -->
+    <color name="dark_primary">#FF8C78FF</color>
+    <color name="dark_primary_dark">#FF5B45E6</color>
+    <color name="dark_on_primary">#FFFFFFFF</color>
+    <color name="dark_lavender">#FF332B6B</color>
+    <color name="dark_lavender_light">#FF27214E</color>
+    <color name="dark_on_lavender">#FFE6E0FF</color>
+    <color name="dark_brand_text">#FFB3A6FF</color>
+    <color name="dark_orange">#FFFF9A52</color>
+    <color name="dark_orange_light">#FF3D2818</color>
+    <color name="dark_ink">#FFF1EEFF</color>
+    <color name="dark_muted">#FFC2BCDB</color>
+    <color name="dark_subtle">#FF8E88AD</color>
+    <color name="dark_background">#FF0C0A1C</color>
+    <color name="dark_surface">#FF19162F</color>
+    <color name="dark_surface_variant">#FF26213F</color>
+    <color name="dark_border">#FF332D55</color>
+    <color name="dark_cyan">#FF1F4A57</color>
+    <color name="dark_peach">#FF5A4128</color>
+    <color name="dark_lilac">#FFBEB0FF</color>
+    <color name="dark_green">#FF2BD38E</color>
+    <color name="dark_red">#FFFF6B6B</color>
+    <color name="dark_navy_gradient_start">#FF1A0E5E</color>
+    <color name="dark_navy_gradient_end">#FF4F35E8</color>
+    <color name="dark_slider_track">#FF3E3650</color>
+    <color name="dark_tile_remote">#FF123E4F</color>
+    <color name="dark_tile_full_time">#FF2E2266</color>
+    <color name="dark_tile_part_time">#FF4A3216</color>
+    <color name="dark_brand_start">#FF7C66FF</color>
+    <color name="dark_brand_end">#FF4527D9</color>
+    <color name="dark_glow_violet">#406A4DFF</color>
+    <color name="dark_glow_orange">#1CFF8A3D</color>
+    <color name="dark_glow_cyan">#1A29B6E0</color>
+    <color name="dark_tile_remote_end">#FF0B2A38</color>
+    <color name="dark_tile_full_time_end">#FF1E1647</color>
+    <color name="dark_tile_part_time_end">#FF33210D</color>
+
+    <!-- Interview room: always dark, whatever the app theme -->
+    <color name="interview_room_background">#FF0E0A1F</color>
+    <color name="interview_room_card">#FF191433</color>
+    <color name="interview_room_accent">#FF2F6FE4</color>
+    <color name="interview_room_exit">#FF3A1620</color>
+    <color name="interview_room_panel">#FF1B1530</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <application android:usesCleartextTraffic="true" tools:replace="android:usesCleartextTraffic">
+        <!-- Phase 0 voice test (STT/TTS latency). Debug builds only; open with
+             adb shell am start -n vku.recruitment/.ui.spike.VoiceSpikeActivity -->
+        <activity android:name=".ui.spike.VoiceSpikeActivity" android:exported="true" />
+    </application>
+</manifest>

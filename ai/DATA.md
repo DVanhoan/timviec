@@ -1,0 +1,9 @@
+# Dữ liệu AI, nguồn và đánh giá
+
+- **SkillSpan**, tập gán nhãn skill và knowledge trong thông báo tuyển dụng (Zhang et al., 2022), tải từ bộ `jjzha/skillspan` trên Hugging Face, giấy phép CC BY 4.0. Giữ nguyên phân chia gốc `train` 4.800, `dev` 3.174, `test` 3.569 câu; script `scripts.py audit` ghi SHA-256 trong `data/audit.json`. Mô hình CRF huấn luyện chỉ trên `train`. Nguồn: https://huggingface.co/datasets/jjzha/skillspan và https://arxiv.org/abs/2204.12811.
+- **O*NET Database 31.0**, bảng `Technology Skills` tải từ O*NET Resource Center, cột Workplace Example (31.821 dòng dữ liệu). O*NET data is provided by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA); attribution required. Nguồn và license: https://www.onetcenter.org/database.html và https://www.onetcenter.org/license.html. Bộ từ vựng chứa tên công nghệ phần mềm; không dùng để suy ra thông tin nhân khẩu học.
+- `data/aliases.json`: tên kỹ năng/biến thể tiếng Việt và tiếng Anh do dự án bổ sung. Kết quả CV kết hợp nhận diện từ khóa O*NET, alias và các đoạn dự đoán bởi CRF. Đoạn CRF được trả riêng (`skill_spans`) để kiểm tra; kỹ năng chuẩn hóa đến từ từ điển.
+
+Đánh giá bằng exact span F1 trên tập test giữ nguyên: **skill 0,2412**, **knowledge 0,4695**; số liệu chi tiết ở `data/evaluation.json`. Đây là thử nghiệm nền tảng, không thể coi là độ chính xác tuyển dụng. CV tiếng Việt khác miền dữ liệu SkillSpan; rà soát kết quả trước khi sử dụng. Thiếu dữ liệu cho điểm thành phần được bỏ qua và trọng số được chuẩn hóa; điểm không dùng thuộc tính nhạy cảm. Chưa có benchmark công bằng, độ chính xác OCR hay đánh giá với hồ sơ thực tế.
+
+Tái lập: trong `ai/`, `pip install -r requirements.txt`, `python scripts.py audit`, `python scripts.py train`, `python scripts.py evaluate`, `pytest -q` (đặt `PYTHONPATH=.` nếu cần). Mô hình `models/skillspan.joblib` đã đóng gói, không nhận file model từ người dùng vì định dạng joblib có thể thực thi mã khi load.

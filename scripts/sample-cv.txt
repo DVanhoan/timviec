@@ -1,0 +1,20 @@
+Nguyen Minh Anh
+Android Developer — Da Nang, Viet Nam
+
+SUMMARY
+Android developer with 2 years of experience building Kotlin applications with Jetpack Compose.
+
+SKILLS
+Kotlin, Java, Android, Jetpack Compose, Git, REST APIs, SQL, Firebase
+
+EXPERIENCE
+Android Developer — Jobspot Labs (2024 – present)
+- Built job search and profile screens in Kotlin and Jetpack Compose.
+- Integrated REST APIs with OkHttp and handled offline caching.
+
+Intern — Cloudworks (2023)
+- Maintained internal tools written in PHP and Laravel.
+- Wrote SQL reports for the operations team.
+
+EDUCATION
+Bachelor of Information Technology — VKU (2022 – 2026)

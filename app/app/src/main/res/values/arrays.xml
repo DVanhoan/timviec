@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Suggestion lists shown in pickers. The user can also type a value that is not listed. -->
+<resources>
+    <string-array name="entry_levels">
+        <item>Trung học phổ thông</item>
+        <item>Cử nhân Công nghệ thông tin</item>
+        <item>Cử nhân Khoa học máy tính</item>
+        <item>Cử nhân Quản trị kinh doanh</item>
+        <item>Thạc sĩ</item>
+        <item>Tiến sĩ</item>
+    </string-array>
+
+    <string-array name="entry_institutions">
+        <item>Trường ĐH CNTT &amp; TT Việt - Hàn (VKU)</item>
+        <item>Đại học Đà Nẵng</item>
+        <item>Đại học Bách khoa Hà Nội</item>
+    </string-array>
+
+    <string-array name="entry_fields">
+        <item>Công nghệ thông tin</item>
+        <item>Khoa học máy tính</item>
+        <item>Kinh doanh</item>
+        <item>Thiết kế</item>
+        <item>Tài chính</item>
+    </string-array>
+
+    <string-array name="entry_languages">
+        <item>Tiếng Việt</item>
+        <item>Tiếng Anh</item>
+        <item>Tiếng Nhật</item>
+        <item>Tiếng Hàn</item>
+        <item>Tiếng Trung</item>
+        <item>Tiếng Pháp</item>
+        <item>Tiếng Đức</item>
+        <item>Tiếng Indonesia</item>
+        <item>Tiếng Ả Rập</item>
+        <item>Tiếng Tây Ban Nha</item>
+    </string-array>
+
+    <string-array name="skill_suggestions">
+        <item>Lãnh đạo</item>
+        <item>Làm việc nhóm</item>
+        <item>Giao tiếp</item>
+        <item>Trách nhiệm</item>
+        <item>Thiết kế UI/UX</item>
+        <item>Thiết kế đồ hoạ</item>
+        <item>Kotlin</item>
+        <item>Android</item>
+        <item>Laravel</item>
+        <item>PHP</item>
+        <item>Python</item>
+        <item>SQL</item>
+        <item>Git</item>
+        <item>Tiếng Anh</item>
+    </string-array>
+
+    <string-array name="interview_role_suggestions">
+        <item>Android Developer</item>
+        <item>Backend Developer</item>
+        <item>Frontend Developer</item>
+        <item>QA Engineer</item>
+    </string-array>
+
+    <string-array name="interview_tips">
+        <item>Tìm không gian yên tĩnh, đủ ánh sáng</item>
+        <item>Đặt camera ngang tầm mắt</item>
+        <item>Nói rõ ràng và không vội vàng</item>
+        <item>Dùng phương pháp STAR cho câu hỏi hành vi</item>
+    </string-array>
+
+    <string-array name="interview_star_hint">
+        <item>Situation: nêu bối cảnh ngắn gọn.</item>
+        <item>Task: bạn chịu trách nhiệm điều gì.</item>
+        <item>Action: bạn đã làm gì, cụ thể.</item>
+        <item>Result: kết quả, nếu có thể bằng số liệu.</item>
+    </string-array>
+</resources>

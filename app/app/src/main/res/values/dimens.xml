@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Spacing, sizes and type scale. Read in Compose through ui/theme/Dimens.kt and Type.kt. -->
+<resources>
+    <!-- Spacing scale -->
+    <dimen name="space_xxs">2dp</dimen>
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">12dp</dimen>
+    <dimen name="space_lg">16dp</dimen>
+    <dimen name="space_xl">20dp</dimen>
+    <dimen name="space_xxl">24dp</dimen>
+    <dimen name="space_xxxl">32dp</dimen>
+    <dimen name="space_huge">40dp</dimen>
+    <dimen name="space_giant">48dp</dimen>
+
+    <!-- Layout -->
+    <dimen name="page_padding">24dp</dimen>
+    <dimen name="section_gap">16dp</dimen>
+    <dimen name="item_gap">8dp</dimen>
+
+    <!-- Corners -->
+    <dimen name="radius_xs">4dp</dimen>
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">12dp</dimen>
+    <dimen name="radius_lg">16dp</dimen>
+    <dimen name="radius_card">20dp</dimen>
+    <dimen name="radius_xl">24dp</dimen>
+    <dimen name="radius_pill">100dp</dimen>
+
+    <!-- Component sizes -->
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="control_height">52dp</dimen>
+    <dimen name="icon_sm">18dp</dimen>
+    <dimen name="icon_md">24dp</dimen>
+    <dimen name="icon_lg">26dp</dimen>
+    <dimen name="icon_button">48dp</dimen>
+    <dimen name="avatar_sm">40dp</dimen>
+    <dimen name="avatar_md">50dp</dimen>
+    <dimen name="avatar_lg">64dp</dimen>
+    <dimen name="avatar_xl">80dp</dimen>
+    <dimen name="bottom_bar_height">68dp</dimen>
+    <dimen name="divider">1dp</dimen>
+    <dimen name="border">1dp</dimen>
+
+    <!-- Job card -->
+    <dimen name="job_card_gap">14dp</dimen>
+    <dimen name="job_card_title_gap">3dp</dimen>
+    <dimen name="job_card_suffix_bottom">1dp</dimen>
+
+    <!-- Elevation -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_sm">1dp</dimen>
+    <dimen name="elevation_md">2dp</dimen>
+    <dimen name="elevation_lg">8dp</dimen>
+
+    <!-- Type scale (sp) -->
+    <dimen name="text_headline_large">32sp</dimen>
+    <dimen name="text_headline_medium">26sp</dimen>
+    <dimen name="text_headline_small">22sp</dimen>
+    <dimen name="text_title_large">20sp</dimen>
+    <dimen name="text_title_medium">17sp</dimen>
+    <dimen name="text_title_small">15sp</dimen>
+    <dimen name="text_body_large">16sp</dimen>
+    <dimen name="text_body_medium">14sp</dimen>
+    <dimen name="text_body_small">12sp</dimen>
+    <dimen name="text_label_large">16sp</dimen>
+    <dimen name="text_label_medium">14sp</dimen>
+    <dimen name="text_label_small">12sp</dimen>
+
+    <dimen name="line_headline_large">40sp</dimen>
+    <dimen name="line_headline_medium">34sp</dimen>
+    <dimen name="line_headline_small">30sp</dimen>
+    <dimen name="line_title_large">28sp</dimen>
+    <dimen name="line_title_medium">24sp</dimen>
+    <dimen name="line_title_small">22sp</dimen>
+    <dimen name="line_body_large">24sp</dimen>
+    <dimen name="line_body_medium">20sp</dimen>
+    <dimen name="line_body_small">17sp</dimen>
+
+    <!-- Navigation -->
+    <dimen name="splash_logo">96dp</dimen>
+    <dimen name="splash_logo_gap">16dp</dimen>
+    <dimen name="text_splash_brand">30sp</dimen>
+    <dimen name="snackbar_bottom_offset">72dp</dimen>
+
+    <!-- Home and filter -->
+    <dimen name="home_avatar">52dp</dimen>
+    <dimen name="home_tile_radius">18dp</dimen>
+    <dimen name="home_banner_padding">22dp</dimen>
+    <dimen name="home_banner_gap">10dp</dimen>
+    <dimen name="home_banner_button_padding_h">18dp</dimen>
+    <dimen name="home_banner_button_padding_v">10dp</dimen>
+    <dimen name="home_search_height">54dp</dimen>
+    <dimen name="home_tiles_height">170dp</dimen>
+    <dimen name="home_tile_padding">12dp</dimen>
+    <dimen name="home_tile_art">56dp</dimen>
+    <dimen name="home_tiles_gap">20dp</dimen>
+    <dimen name="home_quick_tile_radius">20dp</dimen>
+    <dimen name="home_tile_art_gap">12dp</dimen>
+    <dimen name="home_tile_label_gap">4dp</dimen>
+    <dimen name="text_home_tile_count">18sp</dimen>
+    <dimen name="text_home_tile_label">16sp</dimen>
+    <dimen name="text_home_hello">18sp</dimen>
+    <dimen name="line_home_banner">28sp</dimen>
+    <dimen name="bottom_action_padding">14dp</dimen>
+    <dimen name="slider_track_height">4dp</dimen>
+    <dimen name="slider_line_width">3dp</dimen>
+    <dimen name="slider_thumb">22dp</dimen>
+    <dimen name="icon_small">22dp</dimen>
+
+    <!-- Jobs -->
+    <dimen name="letter_spacing_button">0.8sp</dimen>
+    <dimen name="applied_art">150dp</dimen>
+
+    <!-- Search -->
+    <dimen name="search_header_radius">28dp</dimen>
+    <dimen name="search_header_padding_v">18dp</dimen>
+    <dimen name="search_field_padding">14dp</dimen>
+    <dimen name="search_gap">10dp</dimen>
+    <dimen name="search_list_gap">14dp</dimen>
+    <dimen name="search_filter_button">46dp</dimen>
+
+    <!-- Profile -->
+    <dimen name="date_sheet_gap">6dp</dimen>
+    <dimen name="form_bottom_space">120dp</dimen>
+    <dimen name="form_bottom_space_small">100dp</dimen>
+    <dimen name="chip_gap">7dp</dimen>
+    <dimen name="profile_edit_padding_v">6dp</dimen>
+    <dimen name="profile_avatar_border">2dp</dimen>
+
+    <!-- Messages and notifications -->
+    <dimen name="chat_online_dot">7dp</dimen>
+    <dimen name="chat_attach_button">36dp</dimen>
+    <dimen name="chat_bubble_max_width">280dp</dimen>
+    <dimen name="notification_avatar">44dp</dimen>
+
+    <!-- Community -->
+    <dimen name="company_photo_width">200dp</dimen>
+    <dimen name="company_photo_height">140dp</dimen>
+    <dimen name="post_image_height">160dp</dimen>
+    <dimen name="new_post_image_height">180dp</dimen>
+
+    <!-- Auth -->
+    <dimen name="text_auth_title">30sp</dimen>
+    <dimen name="text_welcome_hero">36sp</dimen>
+    <dimen name="line_welcome_hero">42sp</dimen>
+    <dimen name="letter_spacing_google">0.5sp</dimen>
+    <dimen name="auth_top_space">36dp</dimen>
+    <dimen name="auth_top_space_large">56dp</dimen>
+    <dimen name="auth_art_medium">160dp</dimen>
+    <dimen name="auth_art_large">180dp</dimen>
+    <dimen name="welcome_art">320dp</dimen>
+    <dimen name="welcome_button">60dp</dimen>
+    <dimen name="welcome_button_icon">28dp</dimen>
+
+    <!-- Interview practice -->
+    <dimen name="interview_camera_height">180dp</dimen>
+    <dimen name="interview_step_spinner">20dp</dimen>
+    <dimen name="interview_answer_min">96dp</dimen>
+    <dimen name="interview_answer_max">160dp</dimen>
+    <dimen name="interview_sheet_bottom">28dp</dimen>
+    <dimen name="interview_roadmap_dot">26dp</dimen>
+    <dimen name="interview_radar_height">190dp</dimen>
+
+    <!-- Shared components -->
+    <dimen name="letter_spacing_action">0.6sp</dimen>
+    <dimen name="art_default_width">180dp</dimen>
+    <dimen name="art_max_height">340dp</dimen>
+    <dimen name="avatar_default">48dp</dimen>
+    <dimen name="avatar_large_from">60dp</dimen>
+    <dimen name="text_avatar_large">24sp</dimen>
+    <dimen name="text_avatar_medium">18sp</dimen>
+    <dimen name="text_avatar_small">15sp</dimen>
+    <dimen name="empty_padding_v">36dp</dimen>
+    <dimen name="empty_art">205dp</dimen>
+    <dimen name="panel_padding">18dp</dimen>
+    <dimen name="text_section">18sp</dimen>
+    <dimen name="setting_icon_background">44dp</dimen>
+    <dimen name="tag_padding_h">14dp</dimen>
+    <dimen name="tag_padding_v">7dp</dimen>
+    <dimen name="text_tag">13sp</dimen>
+
+    <!-- Redesign -->
+    <dimen name="appear_offset">18dp</dimen>
+    <dimen name="button_radius">16dp</dimen>
+    <dimen name="shadow_button">14dp</dimen>
+    <dimen name="shadow_card">10dp</dimen>
+    <dimen name="bottom_bar_radius">28dp</dimen>
+    <dimen name="bottom_bar_margin">16dp</dimen>
+    <dimen name="bottom_bar_margin_bottom">10dp</dimen>
+    <dimen name="bottom_create_size">50dp</dimen>
+    <dimen name="bottom_drop_radius">22dp</dimen>
+    <dimen name="bottom_drop_inset">3dp</dimen>
+    <dimen name="home_round_icon">46dp</dimen>
+    <dimen name="home_banner_radius">24dp</dimen>
+    <dimen name="home_badge_padding_h">10dp</dimen>
+    <dimen name="home_badge_padding_v">4dp</dimen>
+    <dimen name="home_spark_size">56dp</dimen>
+    <dimen name="home_spark_icon">28dp</dimen>
+    <dimen name="home_spark_lift">5dp</dimen>
+    <dimen name="home_search_radius">16dp</dimen>
+    <dimen name="home_history_button">40dp</dimen>
+    <dimen name="unread_border">1.5dp</dimen>
+</resources>

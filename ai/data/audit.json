@@ -1,0 +1,15 @@
+{
+  "train": {
+    "sentences": 4800,
+    "sha256": "5e884c3426087d14fc437d328eb72132082edbfe1e776292ae0e6e9b36c1e1f6"
+  },
+  "dev": {
+    "sentences": 3174,
+    "sha256": "3732937c6869fe191c749b4efe7ffd597ce84eea1192f09b7fe3bd1eb459e2b4"
+  },
+  "test": {
+    "sentences": 3569,
+    "sha256": "8438eda34939a5877b984ea5daf9e6ff39b2d5c7e3d73cca0499d3de3784d24a"
+  },
+  "onet_sha256": "6aabb96b464288db849580e6510530efff3f80e25dde2bb23f1fc36bb526b016"
+}
